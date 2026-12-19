@@ -6,7 +6,13 @@ InsightForge turns a research question into a cited report. Choose web pages, up
 
 This capstone is a single-user application. The university dataset is synthetic. The research workflow sends selected content to hosted models. Use public or approved material.
 
-[Setup](#local-setup) · [Architecture](#architecture) · [Walkthrough](#from-brief-to-exported-pdf) · [Context engineering](#context-engineering) · [Evaluation](#evaluation) · [Limitations](#known-limitations) · [Roadmap](#production-roadmap) · [Sample report](#generated-sample-report) · [Testing](#testing)
+[Demo](#project-demonstration) · [Setup](#local-setup) · [Architecture](#architecture) · [Walkthrough](#from-brief-to-exported-pdf) · [Context engineering](#context-engineering) · [Evaluation](#evaluation) · [Limitations](#known-limitations) · [Roadmap](#production-roadmap) · [Sample report](#generated-sample-report) · [Testing](#testing)
+
+## Project Demonstration
+
+The demo follows two research briefs from submission through live progress to completed reports. A third example shows how the Planner asks for clarification when a brief is ambiguous.
+
+<!-- [Watch or download the InsightForge AI demo](YOUR_DEMO_LINK) -->
 
 ## Architecture
 
@@ -431,17 +437,13 @@ npm run build
 
 To check a saved Writer input from the project root without calling a model, run `uv run python tests/test_writer_agent.py --run-id "$RUN_ID" --check-only`. Omitting `--check-only` invokes the live Writer and grounding reviewer.
 
-### Demo checklist
-
-For a 5–7 minute recording, prepare a completed report and a monitored topic with a successful baseline first. Submit a brief, show live progress, inspect a citation, export the PDF and show a genuine alert following a scheduled comparison. If a scheduled run finds no material change, explain that outcome and use a previously recorded real alert. Keep secrets, share tokens and private evidence off screen.
-
 ## Security and operational limits
 
 - The application assumes a trusted local user. It has no full authentication or report ownership layer. Keep the API, evidence routes, watchlist and token issuance endpoint private.
 - Share links carry a seven-day HS256 token with `report:read` scope in the URL fragment. The shared viewer sends the token in the Authorization header and receives the selected completed report. Anyone holding the link can read it until expiry while the report remains available. Use HTTPS outside local development and keep tokens out of logs.
 - Web-disabled verification uses saved evidence. PDFs and historical reports must be explicitly selected for scoped requests. Legacy and scheduled requests without selections use automatic planning.
 - Use a restricted university database account and synthetic records. Review any data sent to Groq, Tavily, tracing, Slack or a semantic judge. Safety checks do not replace access controls.
-- Before sharing a repository, inspect the staged file list. Exclude `.env`, virtual environments, local databases, uploads, raw evidence, private reports, execution traces and snapshots. Check the repository root with `git rev-parse --show-toplevel` so unrelated assignments are not published.
+- Keep credentials, local databases, uploads, raw evidence, private reports, execution traces and replay snapshots out of version control.
 
 ## Generated sample report
 
