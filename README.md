@@ -284,6 +284,29 @@ Set `WATCHLIST_SCHEDULER_ENABLED=true` for **one** API process and restart it. C
 
 For a short demo, use Swagger’s `PATCH /watchlist/{watchlist_id}` to set `next_run` to a future ISO 8601 timestamp with an explicit timezone. Keep the topic unchanged between runs. A second run does not guarantee a material change. Editing the topic resets the baseline. Database claims protect against overlapping executions. After an abrupt stop, confirm the original worker is gone before releasing a stale claim through the store.
 
+## Observability with LangSmith
+
+InsightForge integrates LangSmith tracing to provide visibility into
+multi-agent execution, agent interactions, model invocations,
+token consumption and execution latency.
+
+### End-to-End Workflow Trace
+
+The execution trace illustrates the research pipeline, including
+individual agent invocations and nested tool calls.
+
+![LangSmith Workflow Trace](langsmith_tracing/langsmith_tracing_1.png)
+
+### Token Consumption and Execution Latency
+
+LangSmith provides visibility into execution duration and token usage,
+supporting performance analysis and identification of processing
+bottlenecks across the research pipeline.
+
+![LangSmith Token Usage and Latency](langsmith_tracing/latency_token_consumption.png)
+
+
+
 ## Evaluation
 
 ### Five sample briefs
