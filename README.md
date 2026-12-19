@@ -8,11 +8,14 @@ This capstone is a single-user application. The university dataset is synthetic.
 
 [Demo](#project-demonstration) · [Setup](#local-setup) · [Architecture](#architecture) · [Walkthrough](#from-brief-to-exported-pdf) · [Context engineering](#context-engineering) · [Evaluation](#evaluation) · [Limitations](#known-limitations) · [Roadmap](#production-roadmap) · [Sample report](#generated-sample-report) · [Testing](#testing)
 
-## Project Demonstration
+## 🎥 Project Demonstration
 
-The demo follows two research briefs from submission through live progress to completed reports. A third example shows how the Planner asks for clarification when a brief is ambiguous.
+**Demo video:** [Watch or download the MP4](https://github.com/shahpujan/insightforge-agent/releases/download/v1.0.0/Insightforge_AI_Demo.mp4) from the [demo release](https://github.com/shahpujan/insightforge-agent/releases/tag/v1.0.0).
 
-<!-- [Watch or download the InsightForge AI demo](YOUR_DEMO_LINK) -->
+The demonstration follows two research briefs from submission through
+live research execution to completed, evidence-backed reports.
+A third scenario demonstrates how the Planner intelligently requests
+clarification when a research brief is ambiguous.
 
 ## Architecture
 
