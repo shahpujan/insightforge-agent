@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="1300" viewBox="0 0 1040 1300" role="img" aria-labelledby="title desc">
+<title id="title">InsightForge research and monitoring workflow</title>
+<desc id="desc">Manual and scheduled runs share a guarded research pipeline. Only approved reports are saved. Scheduled successes establish or update a baseline and trigger alerts for material changes.</desc>
+<defs><marker id="arrow" markerWidth="7" markerHeight="7" refX="6" refY="3.5" orient="auto"><path fill="#526a80" d="M0 0L7 3.5 0 7Z"/></marker></defs>
+<rect width="1040" height="1300" fill="white" rx="18"/>
+<g font-family="Arial, sans-serif" text-anchor="middle">
+<text x="26" y="31" text-anchor="start" font-size="15" font-weight="bold" letter-spacing="1.6" fill="#087f75">01   /   START A RUN</text>
+<text x="26" y="455" text-anchor="start" font-size="15" font-weight="bold" letter-spacing="1.6" fill="#087f75">02   /   COLLECT AUTHORIZED EVIDENCE</text>
+<text x="26" y="774" text-anchor="start" font-size="15" font-weight="bold" letter-spacing="1.6" fill="#087f75">03   /   WRITE AND VERIFY</text>
+<text x="26" y="1074" text-anchor="start" font-size="15" font-weight="bold" letter-spacing="1.6" fill="#087f75">04   /   PUBLISH AND MONITOR</text>
+<g transform="translate(168 90)"><rect x="-143" y="-33" width="286" height="66" rx="10" fill="#e6f4f1" stroke="#087f75" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">Next.js interface</text><text y="19" font-size="15" fill="#334963">Brief, sources and live SSE</text></g>
+<g transform="translate(520 90)"><rect x="-160" y="-33" width="320" height="66" rx="10" fill="#e8f0fe" stroke="#3367d6" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">FastAPI</text><text y="19" font-size="15" fill="#334963">Run ID · BackgroundTasks</text></g>
+<g transform="translate(872 90)"><rect x="-143" y="-33" width="286" height="66" rx="10" fill="#fff3d9" stroke="#b47813" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">PostgreSQL</text><text y="19" font-size="15" fill="#334963">Run and task status</text></g>
+<path d="M311 86H358" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M360 100H313" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M680 86H727" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M729 100H682" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<g transform="translate(168 190)"><rect x="-143" y="-33" width="286" height="66" rx="10" fill="#e4f4e8" stroke="#388155" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">APScheduler</text><text y="19" font-size="15" fill="#334963">Claim a due watchlist topic</text></g>
+<g transform="translate(520 190)"><rect x="-160" y="-33" width="320" height="66" rx="10" fill="#e8f0fe" stroke="#3367d6" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">Initialize LangGraph run</text><text y="19" font-size="15" fill="#334963">Create or reuse the run ID</text></g>
+<path d="M311 190H358" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<g transform="translate(520 290)"><rect x="-160" y="-33" width="320" height="66" rx="10" fill="#fde8e8" stroke="#c35151" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">NeMo input check</text><text y="19" font-size="15" fill="#334963">Validate research brief</text></g>
+<g transform="translate(872 290)"><rect x="-143" y="-33" width="286" height="66" rx="10" fill="#fde8e8" stroke="#c35151" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">Blocked or error</text><text y="19" font-size="15" fill="#334963">Stop before research</text></g>
+<g transform="translate(520 390)"><rect x="-160" y="-33" width="320" height="66" rx="10" fill="#f0eafe" stroke="#805ad5" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">DeepAgents Planner</text><text y="19" font-size="15" fill="#334963">Validate tasks and TODOs</text></g>
+<g transform="translate(872 390)"><rect x="-143" y="-33" width="286" height="66" rx="10" fill="#fde8e8" stroke="#c35151" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">Clarification required</text><text y="19" font-size="15" fill="#334963">End run and ask user</text></g>
+<path d="M680 290H727" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M680 390H727" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<g transform="translate(520 490)"><rect x="-160" y="-33" width="320" height="66" rx="10" fill="#f0eafe" stroke="#805ad5" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">Researcher executor</text><text y="19" font-size="15" fill="#334963">Dispatch independent tasks</text></g>
+<path d="M520 123v32" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M520 223v32" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M520 323v32" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M520 423v32" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<g transform="translate(137 596)"><rect x="-113.5" y="-33" width="227" height="66" rx="10" fill="#f0eafe" stroke="#805ad5" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">Web search</text><text y="19" font-size="15" fill="#334963">Tavily</text></g>
+<path d="M520 523V543H137V561" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M137 629V650H435V669" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<g transform="translate(392 596)"><rect x="-113.5" y="-33" width="227" height="66" rx="10" fill="#f0eafe" stroke="#805ad5" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">Document Reader</text><text y="19" font-size="15" fill="#334963">Selected PDFs · Qdrant</text></g>
+<path d="M520 523V543H392V561" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M392 629V650H435V669" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<g transform="translate(648 596)"><rect x="-113.5" y="-33" width="227" height="66" rx="10" fill="#f0eafe" stroke="#805ad5" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">University SQL</text><text y="19" font-size="15" fill="#334963">Restricted queries</text></g>
+<path d="M520 523V543H648V561" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M648 629V650H605V669" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<g transform="translate(903 596)"><rect x="-113.5" y="-33" width="227" height="66" rx="10" fill="#f0eafe" stroke="#805ad5" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">Prior reports</text><text y="19" font-size="15" fill="#334963">Selected reports</text></g>
+<path d="M520 523V543H903V561" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M903 629V650H605V669" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<g transform="translate(520 704)"><rect x="-160" y="-33" width="320" height="66" rx="10" fill="#fff3d9" stroke="#b47813" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">Persisted evidence IDs</text><text y="19" font-size="15" fill="#334963">Usable sources required</text></g>
+<g transform="translate(872 704)"><rect x="-143" y="-33" width="286" height="66" rx="10" fill="#f0eafe" stroke="#805ad5" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">Entity extraction</text><text y="19" font-size="15" fill="#334963">Optional · authorized IDs only</text></g>
+<path d="M680 704H727" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<g transform="translate(520 810)"><rect x="-160" y="-33" width="320" height="66" rx="10" fill="#f0eafe" stroke="#805ad5" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">Synthesis</text><text y="19" font-size="15" fill="#334963">Map → Reduce · 6,000 tokens</text></g>
+<path d="M520 737V775" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M872 737V810H682" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<g transform="translate(520 910)"><rect x="-160" y="-33" width="320" height="66" rx="10" fill="#f0eafe" stroke="#805ad5" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">Writer and FactChecker</text><text y="19" font-size="15" fill="#334963">Ground claims · verify a sample</text></g>
+<g transform="translate(520 1010)"><rect x="-160" y="-33" width="320" height="66" rx="10" fill="#fde8e8" stroke="#c35151" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">NeMo output check</text><text y="19" font-size="15" fill="#334963">Review final Markdown</text></g>
+<g transform="translate(872 1010)"><rect x="-143" y="-33" width="286" height="66" rx="10" fill="#fde8e8" stroke="#c35151" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">Blocked or error</text><text y="19" font-size="15" fill="#334963">Withhold the report</text></g>
+<path d="M680 1010H727" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<g transform="translate(520 1120)"><rect x="-160" y="-33" width="320" height="66" rx="10" fill="#e8f0fe" stroke="#3367d6" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">Persist completed report</text><text y="19" font-size="15" fill="#334963">Approved output only</text></g>
+<g transform="translate(168 1120)"><rect x="-143" y="-33" width="286" height="66" rx="10" fill="#e6f4f1" stroke="#087f75" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">Report viewer</text><text y="19" font-size="15" fill="#334963">Citations · exports · sharing</text></g>
+<path d="M360 1120H313" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M520 843V875" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M520 943V975" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M520 1043V1085" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<g transform="translate(168 1230)"><rect x="-143" y="-33" width="286" height="66" rx="10" fill="#e4f4e8" stroke="#388155" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">First scheduled success</text><text y="19" font-size="15" fill="#334963">Establish baseline · no alert</text></g>
+<g transform="translate(520 1230)"><rect x="-160" y="-33" width="320" height="66" rx="10" fill="#e4f4e8" stroke="#388155" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">Later scheduled successes</text><text y="19" font-size="15" fill="#334963">Diff Agent · update baseline</text></g>
+<g transform="translate(872 1230)"><rect x="-143" y="-33" width="286" height="66" rx="10" fill="#e4f4e8" stroke="#388155" stroke-width="1.6"/><text y="-4" font-size="19" font-weight="bold" fill="#182f45">Material changes only</text><text y="19" font-size="15" fill="#334963">Alert feed · optional Slack</text></g>
+<path d="M520 1153V1195" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M520 1153V1175H168V1195" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+<path d="M680 1230H727" stroke="#526a80" stroke-width="2" stroke-linejoin="round" fill="none" marker-end="url(#arrow)"/>
+</g>
+</svg>

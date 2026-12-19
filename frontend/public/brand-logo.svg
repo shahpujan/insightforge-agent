@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 228 58" fill="none" role="img" aria-labelledby="title">
+  <title id="title">InsightForge AI — Discover · Connect · Understand</title>
+  <g transform="translate(0 1)" stroke="#00897B" stroke-width="1.6">
+    <circle cx="22" cy="21" r="17"/>
+    <path d="M22 4v17l15 9M22 21l-3 2" stroke-linecap="round"/>
+    <g fill="#00897B" stroke="#F8FAF9" stroke-width="1.6">
+      <circle cx="22" cy="4" r="4.6"/><circle cx="37" cy="12.5" r="4.6"/>
+      <circle cx="37" cy="29.5" r="4.6"/><circle cx="22" cy="38" r="4.6"/>
+      <circle cx="7" cy="29.5" r="4.6"/><circle cx="7" cy="12.5" r="4.6"/>
+      <circle cx="20" cy="22" r="5"/>
+    </g>
+  </g>
+  <g font-family="Arial, Helvetica, sans-serif" font-size="23" font-weight="700" letter-spacing="-.9">
+    <text x="48" y="29" fill="#17213E">Insight<tspan fill="#00897B">Forge</tspan></text>
+  </g>
+  <rect x="198" y="12" width="27" height="20" rx="5" fill="#E0F2F1" stroke="#CBE5E1" stroke-width=".7"/>
+  <text x="211.5" y="26" text-anchor="middle" fill="#00695C" font-family="Arial, Helvetica, sans-serif" font-size="12" font-weight="600">AI</text>
+  <text x="114" y="54" text-anchor="middle" fill="#526D69" font-family="Arial, Helvetica, sans-serif" font-size="10.7" letter-spacing=".25">Discover · Connect · Understand</text>
+</svg>

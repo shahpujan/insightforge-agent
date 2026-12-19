@@ -1,0 +1,56 @@
+# Credentials
+.env
+.env.*
+!.env.example
+postgres_password.txt
+*password*.txt
+credentials.json
+secrets.json
+*.pem
+*.key
+
+# Python
+.venv/
+venv/
+.uv-cache/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Private research data
+/data/
+qdrant_storage/
+uploads/
+
+# Generated reports
+*.pdf
+writer_output.json
+writer_report.md
+fact_checker_output.json
+fact_checked_report.md
+insightforge-*.md
+insightforge_test.md
+
+# Personal development files
+*.xlsx
+flow_so_far*.txt
+learning_notes.md
+InsightForge_Updated_Detailed_Assignment_Plan.md
+
+# Frontend
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+
+# Development environment
+.vscode/
+.idea/
+*.log
+*.bak
+.DS_Store
+
+# Videos
+*.mp4
+*.mov
+*.webm
